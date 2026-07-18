@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Portfolio · Trần Hương Quỳnh Chi</title>
+<meta name="description" content="Portfolio học tập của Trần Hương Quỳnh Chi — Kinh tế và Kinh doanh Quốc tế, Trường Đại học Kinh tế, ĐHQGHN." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#F7F4FB;
+  --bg-2:#EFE9F7;
+  --card:#FFFFFF;
+  --violet:#5B4B8A;
+  --violet-dark:#3D3163;
+  --violet-soft:#B7A6DC;
+  --rose:#C97D9B;
+  --rose-soft:#F6E4EC;
+  --gold:#C9A86A;
+  --ink:#332B44;
+  --muted:#7C7290;
+  --line:#E7DEF3;
+  --radius:18px;
+  --shadow:0 20px 45px -30px rgba(61,49,99,.55);
+  --shadow-sm:0 10px 24px -18px rgba(61,49,99,.55);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{
+  font-family:'Be Vietnam Pro',system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:'Lora','Playfair Display',Georgia,serif;line-height:1.25;color:var(--violet-dark);font-weight:600}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+/* ── SHELL: 2 cột ── */
+.shell{
+  max-width:1200px;margin:0 auto;padding:28px 24px 0;
+  display:grid;grid-template-columns:300px 1fr;gap:34px;align-items:start;
+}
+
+/* ── SIDEBAR ── */
+.side{
+  position:sticky;top:28px;
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  padding:26px 22px;box-shadow:var(--shadow);
+}
+.photo{
+  width:150px;height:150px;margin:0 auto 16px;border-radius:50%;overflow:hidden;
+  border:4px solid #fff;box-shadow:0 0 0 2px var(--violet-soft), var(--shadow-sm);
+}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.side h1{font-size:1.42rem;text-align:center;letter-spacing:-.01em}
+.side .role{
+  text-align:center;color:var(--rose);font-size:.86rem;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;margin-top:6px;
+}
+.facts{margin:20px 0 18px;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);padding:16px 0;display:grid;gap:10px}
+.facts div{display:flex;justify-content:space-between;gap:10px;font-size:.87rem}
+.facts span:first-child{color:var(--muted)}
+.facts span:last-child{color:var(--violet-dark);font-weight:600;text-align:right}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:20px;justify-content:center}
+.tag{background:var(--rose-soft);color:#8E4E68;border-radius:9px;padding:5px 11px;font-size:.8rem;font-weight:500}
+.menu{display:grid;gap:3px}
+.menu a{
+  padding:9px 14px;border-radius:11px;font-size:.92rem;font-weight:500;color:var(--muted);
+  display:flex;align-items:center;gap:9px;transition:background .18s,color .18s;
+}
+.menu a:hover{background:var(--bg-2);color:var(--violet-dark)}
+.menu a .n{font-size:.9rem;opacity:.85}
+
+/* ── MAIN ── */
+main{padding-bottom:10px}
+.band{
+  background:linear-gradient(125deg,var(--violet) 0%,#7A63A8 48%,var(--rose) 130%);
+  color:#fff;border-radius:24px;padding:44px 42px;box-shadow:var(--shadow);
+  position:relative;overflow:hidden;
+}
+.band:after{
+  content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;
+  background:rgba(255,255,255,.10);
+}
+.band .kicker{
+  font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600;
+  color:#F2DCE7;margin-bottom:14px;
+}
+.band h2{color:#fff;font-size:clamp(1.9rem,3.6vw,2.7rem);max-width:19ch}
+.band p{color:#EDE4F6;margin-top:14px;max-width:52ch;font-size:1.03rem}
+.band .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.band .cta a{
+  background:#fff;color:var(--violet-dark);border-radius:999px;padding:11px 24px;
+  font-weight:600;font-size:.93rem;box-shadow:var(--shadow-sm);
+}
+.band .cta a.line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6);box-shadow:none}
+
+section{margin-top:44px;scroll-margin-top:24px}
+.head{display:flex;align-items:baseline;gap:14px;margin-bottom:20px;flex-wrap:wrap}
+.head h3{font-size:1.6rem}
+.head .line{flex:1;height:1px;background:var(--line);min-width:40px}
+.head .count{color:var(--rose);font-size:.85rem;font-weight:600}
+
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow-sm);
+}
+.box h4{font-size:1.1rem;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.box p+p{margin-top:10px}
+.box p{color:#584E6B}
+.box ul{list-style:none;display:grid;gap:8px}
+.box li{position:relative;padding-left:22px;color:#584E6B;font-size:.96rem}
+.box li:before{
+  content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:3px;
+  background:var(--violet-soft);transform:rotate(45deg);
+}
+.box.accent{background:linear-gradient(160deg,#FBF7FF,#F4EEFB);border-color:#E2D6F5}
+
+/* ── DANH SÁCH BÀI: accordion ── */
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);margin-bottom:14px;overflow:hidden;
+}
+.work summary{
+  list-style:none;cursor:pointer;padding:20px 24px;display:grid;
+  grid-template-columns:52px 1fr auto;gap:18px;align-items:center;
+}
+.work summary::-webkit-details-marker{display:none}
+.work .num{
+  width:52px;height:52px;border-radius:15px;display:grid;place-items:center;
+  background:linear-gradient(150deg,var(--violet),var(--rose));color:#fff;
+  font-family:'Lora',serif;font-size:1.15rem;font-weight:600;box-shadow:var(--shadow-sm);
+}
+.work .ttl{min-width:0}
+.work .ttl .cat{
+  font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);font-weight:600;
+}
+.work .ttl h4{font-size:1.12rem;margin:3px 0 4px;color:var(--violet-dark)}
+.work .ttl p{font-size:.92rem;color:var(--muted);margin:0}
+.work .chev{
+  width:34px;height:34px;border-radius:50%;background:var(--bg-2);color:var(--violet);
+  display:grid;place-items:center;font-size:.9rem;transition:transform .22s;
+}
+.work[open] .chev{transform:rotate(180deg)}
+.work .panel{padding:0 24px 22px;border-top:1px solid var(--line);margin-top:2px}
+.work .panel .desc{padding:16px 0 14px;color:#584E6B;font-size:.96rem}
+.work iframe{width:100%;height:560px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.work .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.btn{
+  border-radius:10px;padding:9px 18px;font-size:.9rem;font-weight:600;
+  background:var(--violet);color:#fff;
+}
+.btn:hover{background:var(--violet-dark)}
+.btn.ghost{background:var(--bg-2);color:var(--violet-dark)}
+.btn.ghost:hover{background:#E4DAF4}
+
+/* ── TỔNG KẾT ── */
+.steps{display:grid;gap:14px}
+.step{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--rose);
+  border-radius:14px;padding:18px 22px;box-shadow:var(--shadow-sm);
+}
+.step h4{font-size:1.05rem;margin-bottom:6px}
+.step p{color:#584E6B;font-size:.95rem}
+.pull{
+  margin-top:20px;background:linear-gradient(135deg,var(--violet-dark),var(--violet) 60%,var(--rose));
+  color:#F7EFF7;border-radius:20px;padding:32px 34px;box-shadow:var(--shadow);
+}
+.pull p{font-family:'Lora',serif;font-style:italic;font-size:clamp(1.1rem,2.2vw,1.42rem);line-height:1.55}
+.pull .by{margin-top:12px;font-family:'Be Vietnam Pro',sans-serif;font-style:normal;font-size:.88rem;opacity:.9;font-weight:500}
+
+footer{
+  margin-top:46px;background:var(--violet-dark);color:#DDD2F0;
+  border-radius:24px 24px 0 0;padding:34px 40px 26px;
+}
+footer h4{color:#fff;font-size:1.25rem;margin-bottom:6px}
+.foot{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between}
+.foot p{font-size:.92rem;color:#BFB0DD;max-width:34ch}
+.foot .info{display:grid;gap:6px;font-size:.9rem}
+.foot .info div{display:flex;gap:10px}
+.foot .info .k{color:#A392C9;min-width:66px}
+.foot-end{margin-top:24px;border-top:1px solid #4B3D77;padding-top:14px;font-size:.82rem;color:#9C8CC2;text-align:center}
+
+@media(max-width:960px){
+  .shell{grid-template-columns:1fr;padding:18px 16px 0;gap:22px}
+  .side{position:static}
+  .photo{width:120px;height:120px}
+  .menu{grid-template-columns:repeat(auto-fit,minmax(120px,1fr));display:grid}
+  .band{padding:32px 26px}
+  .work summary{grid-template-columns:44px 1fr auto;gap:12px;padding:16px}
+  .work .num{width:44px;height:44px;font-size:1rem}
+  .work .panel{padding:0 16px 18px}
+  .work iframe{height:420px}
+  footer{padding:28px 22px 20px;border-radius:20px 20px 0 0}
+}
+</style>
+</head>
+<body>
+
+<div class="shell">
+
+  <!-- SIDEBAR -->
+  <aside class="side">
+    <div class="photo"><img src="avatar.jpg" alt="Ảnh chân dung Trần Hương Quỳnh Chi" /></div>
+    <h1>Trần Hương Quỳnh Chi</h1>
+    <div class="role">Kinh tế &amp; KDQT</div>
+
+    <div class="facts">
+      <div><span>Mã sinh viên</span><span>25052745</span></div>
+      <div><span>Lớp</span><span>KTQT 3</span></div>
+      <div><span>Khoa</span><span>Kinh tế &amp; KDQT</span></div>
+      <div><span>Trường</span><span>ĐH Kinh tế · ĐHQGHN</span></div>
+    </div>
+
+    <div class="tags">
+      <span class="tag">💃 Nhảy múa</span>
+      <span class="tag">✈️ Du lịch</span>
+      <span class="tag">🛍️ Mua sắm</span>
+    </div>
+
+    <nav class="menu">
+      <a href="#home"><span class="n">✦</span> Trang chủ</a>
+      <a href="#about"><span class="n">✦</span> Giới thiệu</a>
+      <a href="#goals"><span class="n">✦</span> Mục tiêu</a>
+      <a href="#works"><span class="n">✦</span> 7 bài học</a>
+      <a href="#sum"><span class="n">✦</span> Tổng kết</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <main>
+
+    <div class="band" id="home">
+      <div class="kicker">Hồ sơ học tập số · VNU1001</div>
+      <h2>Hành trình học công nghệ số của mình</h2>
+      <p>Mình là sinh viên khoa Kinh tế và Kinh doanh Quốc tế, Trường Đại học Kinh tế – ĐHQGHN. Đây là nơi mình tập hợp toàn bộ sản phẩm của học phần Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo.</p>
+      <div class="cta">
+        <a href="#works">Xem 7 bài học →</a>
+        <a href="#about" class="line">Về mình</a>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="head"><h3>Giới thiệu</h3><span class="line"></span></div>
+      <div class="grid g2">
+        <div class="box">
+          <h4>👋 Đôi nét về mình</h4>
+          <p>Mình là <strong>Trần Hương Quỳnh Chi</strong>, sinh viên lớp KTQT 3, khoa Kinh tế và Kinh doanh Quốc tế. Học ngành liên quan tới thương mại và hội nhập nghĩa là mình phải quen với dữ liệu, với thông tin đa nguồn và với những công cụ số thay đổi rất nhanh — đó cũng là lý do học phần này để lại nhiều thứ dùng được cho mình.</p>
+          <p>Ngoài giờ học, mình thích <strong>nhảy múa</strong>, <strong>du lịch</strong> và <strong>mua sắm</strong>. Nhảy giúp mình giữ năng lượng, còn những chuyến đi cho mình cách nhìn thực tế về văn hoá và thị trường ở từng nơi mình đặt chân tới.</p>
+        </div>
+        <div class="box accent">
+          <h4>📌 Mục tiêu của Portfolio</h4>
+          <ul>
+            <li>Hệ thống lại toàn bộ kỹ năng số đã học trong một sản phẩm thống nhất.</li>
+            <li>Lưu trữ sản phẩm cá nhân để dễ truy cập và chia sẻ về sau.</li>
+            <li>Làm hồ sơ năng lực giới thiệu bản thân khi ứng tuyển thực tập.</li>
+          </ul>
+          <p style="margin-top:14px">Mỗi bài dưới đây đều kèm file PDF gốc, bấm vào là đọc được ngay trên trang.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="goals">
+      <div class="head"><h3>Mục tiêu</h3><span class="line"></span></div>
+      <div class="grid g2">
+        <div class="box">
+          <h4>🎯 Mục tiêu học tập</h4>
+          <ul>
+            <li>Học tập xuất sắc.</li>
+            <li>Có học bổng.</li>
+            <li>Được trau dồi kinh nghiệm.</li>
+            <li>Được trải nghiệm nhiều ở môi trường học tập.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h4>🧭 Mục tiêu tương lai</h4>
+          <ul>
+            <li>Có công việc ổn định.</li>
+            <li>Có mức lương cao.</li>
+            <li>Góp phần giúp đỡ cho nền kinh tế quốc gia.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="works">
+      <div class="head"><h3>Dự án &amp; Bài học</h3><span class="line"></span><span class="count">7 sản phẩm</span></div>
+
+      <details class="work" open>
+        <summary>
+          <div class="num">01</div>
+          <div class="ttl">
+            <div class="cat">Máy tính &amp; thiết bị ngoại vi</div>
+            <h4>Thao tác cơ bản với tệp tin và thư mục</h4>
+            <p>12 bước thực hành trên File Explorer, kèm 16 ảnh minh chứng.</p>
+          </div>
+          <div class="chev">▾</div>
+        </summary>
+        <div class="panel">
+          <p class="desc">Mình thực hành đủ chuỗi thao tác trên ổ D: — tạo thư mục ThucHanh, tạo và đổi tên tệp GhiChu.txt thành GhiChuQuanTrong.txt, tạo thư mục con TaiLieu, sao chép và di chuyển tệp, xóa vào Thùng rác, xóa vĩnh viễn bằng Shift + Delete rồi khôi phục lại bằng lệnh Restore.</p>
+          <iframe src="pdf/bai1.pdf" title="Bài 1" loading="eager"></iframe>
+          <div class="acts">
+            <a class="btn" href="pdf/bai1.pdf" target="_blank" rel="noopener">Mở tab mới ↗</a>
+            <a class="btn ghost" href="pdf/bai1.pdf" download>Tải PDF</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="work">
+        <summary>
+          <div class="num">02</div>
+          <div class="ttl">
+            <div class="cat">Khai thác dữ liệu &amp; thông tin</div>
+            <h4>Tìm kiếm và đánh giá nguồn tin học thuật</h4>
+            <p>10 nguồn về hành vi mua sắm trực tuyến của Gen Z, chấm theo 4 tiêu chí.</p>
+          </div>
+          <div class="chev">▾</div>
+        </summary>
+        <div class="panel">
+          <p class="desc">Bảng đánh giá gồm bài báo khoa học (Tạp chí Kinh tế &amp; Phát triển, MDPI, Springer), sách chuyên khảo, giáo trình ĐHQGHN và các nguồn mở như báo cáo TMĐT của Bộ Công Thương hay Digital 2026 của We Are Social — mỗi nguồn đều được nhận xét về phương pháp, độ trích dẫn và tính cập nhật.</p>
+          <iframe src="pdf/bai2.pdf" title="Bài 2" loading="eager"></iframe>
+          <div class="acts">
+            <a class="btn" href="pdf/bai2.pdf" target="_blank" rel="noopener">Mở tab mới ↗</a>
+            <a class="btn ghost" href="pdf/bai2.pdf" download>Tải PDF</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="work">
+        <summary>
+          <div class="num">03</div>
+          <div class="ttl">
+            <div class="cat">Tổng quan Trí tuệ nhân tạo</div>
+            <h4>Viết prompt hiệu quả cho các tác vụ học tập</h4>
+            <p>Ba tác vụ, ba cấp độ prompt, kèm bảng so sánh kết quả.</p>
+          </div>
+          <div class="chev">▾</div>
+        </summary>
+        <div class="panel">
+          <p class="desc">Ba tác vụ được chọn gồm: tóm tắt bài báo về tác động của biến đổi khí hậu đến đa dạng sinh học đại dương, giải thích thuyết tương đối hẹp của Einstein, và tạo bộ câu hỏi ôn tập về Triều đại nhà Trần.</p>
+          <iframe src="pdf/bai3.pdf" title="Bài 3" loading="eager"></iframe>
+          <div class="acts">
+            <a class="btn" href="pdf/bai3.pdf" target="_blank" rel="noopener">Mở tab mới ↗</a>
+            <a class="btn ghost" href="pdf/bai3.pdf" download>Tải PDF</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="work">
+        <summary>
+          <div class="num">04</div>
+          <div class="ttl">
+            <div class="cat">Công cụ hợp tác trực tuyến</div>
+            <h4>Dự án nhóm “Kinh doanh quán bún bò Huế”</h4>
+            <p>Làm việc nhóm qua Google Docs và Microsoft Teams.</p>
+          </div>
+          <div class="chev">▾</div>
+        </summary>
+        <div class="panel">
+          <p class="desc">Nhóm 23 cùng xây dựng kế hoạch kinh doanh: nguồn vốn, mặt bằng, thiết kế không gian và thực đơn. Mình phụ trách phần <em>mặt bằng</em> — khảo sát giá thuê theo khu vực, điều kiện đặt cọc và tiêu chí chọn địa điểm. Toàn bộ tài liệu được đồng soạn thảo trên Google Docs và họp qua Microsoft Teams.</p>
+          <iframe src="pdf/bai4.pdf" title="Bài 4" loading="eager"></iframe>
+          <div class="acts">
+            <a class="btn" href="pdf/bai4.pdf" target="_blank" rel="noopener">Mở tab mới ↗</a>
+            <a class="btn ghost" href="pdf/bai4.pdf" download>Tải PDF</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="work">
+        <summary>
+          <div class="num">05</div>
+          <div class="ttl">
+            <div class="cat">Sáng tạo nội dung số</div>
+            <h4>“Gen Z và bước chuyển mình trong kỷ nguyên tìm kiếm bằng AI”</h4>
+            <p>Bài phân tích chuyên sâu làm cùng Gemini, DALL·E 3 và Canva AI.</p>
+          </div>
+          <div class="chev">▾</div>
+        </summary>
+        <div class="panel">
+          <p class="desc">Dự án dùng phối hợp ba nhóm công cụ: Gemini dựng dàn ý và triển khai luận điểm, DALL·E 3 tạo ảnh minh hoạ phong cách corporate memphis, Canva AI lo bố cục bài blog. Phần đắt nhất của bài là luận điểm riêng: AI tổng hợp rất giỏi nhưng không thay được trải nghiệm thực tế, nên Gen Z vẫn tìm “review” từ người thật.</p>
+          <iframe src="pdf/bai5.pdf" title="Bài 5" loading="eager"></iframe>
+          <div class="acts">
+            <a class="btn" href="pdf/bai5.pdf" target="_blank" rel="noopener">Mở tab mới ↗</a>
+            <a class="btn ghost" href="pdf/bai5.pdf" download>Tải PDF</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="work">
+        <summary>
+          <div class="num">06</div>
+          <div class="ttl">
+            <div class="cat">An toàn &amp; liêm chính học thuật</div>
+            <h4>Sử dụng AI có trách nhiệm</h4>
+            <p>Chính sách AI của ĐHQGHN, thực hành với Gemini và 5 nguyên tắc cá nhân.</p>
+          </div>
+          <div class="chev">▾</div>
+        </summary>
+        <div class="panel">
+          <p class="desc">Bài phân tích quan điểm “không cấm đoán nhưng kiểm soát chặt” của ĐHQGHN, ghi lại quá trình dùng Gemini hỗ trợ đề tài tác động của mạng xã hội tới tâm lý Gen Z, kèm cách trích dẫn minh bạch và bộ nguyên tắc riêng: tư duy trước – prompt sau, luôn fact-check, giữ tiếng nói cá nhân, minh bạch, bảo mật thông tin.</p>
+          <iframe src="pdf/bai6.pdf" title="Bài 6" loading="eager"></iframe>
+          <div class="acts">
+            <a class="btn" href="pdf/bai6.pdf" target="_blank" rel="noopener">Mở tab mới ↗</a>
+            <a class="btn ghost" href="pdf/bai6.pdf" download>Tải PDF</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="work">
+        <summary>
+          <div class="num">07</div>
+          <div class="ttl">
+            <div class="cat">Tự động hóa quy trình</div>
+            <h4>Thiết lập luồng tự động với Zapier</h4>
+            <p>Kết nối Google Sheets với hành động tự động qua một Zap.</p>
+          </div>
+          <div class="chev">▾</div>
+        </summary>
+        <div class="panel">
+          <p class="desc">Mình dựng một Zap lấy trigger “New Spreadsheet Row” từ Google Sheets: mỗi khi có dòng dữ liệu mới (họ tên, email, thời gian gửi), Zapier tự động nhận bản ghi và chạy hành động tiếp theo mà không cần thao tác thủ công. Ảnh minh chứng ghi lại các bước Setup – Configure – Test của luồng.</p>
+          <iframe src="pdf/bai7.pdf" title="Bài 7" loading="eager"></iframe>
+          <div class="acts">
+            <a class="btn" href="pdf/bai7.pdf" target="_blank" rel="noopener">Mở tab mới ↗</a>
+            <a class="btn ghost" href="pdf/bai7.pdf" download>Tải PDF</a>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section id="sum">
+      <div class="head"><h3>Tổng kết</h3><span class="line"></span></div>
+      <div class="steps">
+        <div class="step"><h4>Kỹ năng mình giữ lại được</h4><p>Tổ chức tệp – thư mục có quy tắc, thẩm định độ tin cậy của nguồn tài liệu, viết prompt có vai trò và bối cảnh, phối hợp nhóm trên nền tảng trực tuyến, và tự động hóa những việc lặp đi lặp lại bằng Zapier.</p></div>
+        <div class="step"><h4>Điều mình tâm đắc nhất</h4><p>AI trả lời rất nhanh và rất tự tin, nhưng phần làm nên giá trị của một bài viết lại nằm ở chỗ AI không có: trải nghiệm thật và quan điểm riêng. Đó là kết luận mình rút ra khi làm Bài 5 và cũng là cách mình dùng AI từ đó tới giờ.</p></div>
+        <div class="step"><h4>Thách thức đã gặp</h4><p>Khó nhất là ở Bài 2 — phân biệt giữa một bài báo đã qua bình duyệt với một báo cáo thị trường nghe rất thuyết phục nhưng thiếu phương pháp nghiên cứu. Ở Bài 4, việc thống nhất tiến độ giữa các thành viên cũng mất khá nhiều thời gian.</p></div>
+        <div class="step"><h4>Bước tiếp theo</h4><p>Mang những kỹ năng này vào các học phần chuyên ngành Kinh tế quốc tế, giữ kết quả học tập ở mức xuất sắc để giành học bổng, và tìm cơ hội thực tập để trau dồi kinh nghiệm thực tế.</p></div>
+      </div>
+
+      <div class="pull">
+        <p>Công nghệ giúp mình đi nhanh hơn, nhưng chính tư duy phản biện mới quyết định mình đi tới đâu.</p>
+        <div class="by">— Trần Hương Quỳnh Chi</div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot">
+        <div>
+          <h4>Trần Hương Quỳnh Chi</h4>
+          <p>Cảm ơn bạn đã ghé thăm hồ sơ học tập số của mình. Hãy kết nối để cùng học hỏi nhé!</p>
+        </div>
+        <div class="info">
+          <div><span class="k">Khoa</span><span>Kinh tế và Kinh doanh Quốc tế</span></div>
+          <div><span class="k">Lớp</span><span>KTQT 3</span></div>
+          <div><span class="k">MSV</span><span>25052745</span></div>
+          <div><span class="k">Trường</span><span>ĐH Kinh tế – ĐHQGHN</span></div>
+        </div>
+      </div>
+      <div class="foot-end">© 2026 Trần Hương Quỳnh Chi · Portfolio môn Nhập môn Công nghệ số &amp; Ứng dụng Trí tuệ nhân tạo</div>
+    </footer>
+
+  </main>
+</div>
+
+</body>
+</html>
